@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fest Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- 🔹 Sidebar -->
+  <aside class="sidebar">
+    <h2>🎉 Fest</h2>
+    <ul>
+      <li>Dashboard</li>
+      <li>Registration</li>
+      <li>Verification</li>
+      <li>Certificates</li>
+      <li>Attendance</li>
+      <li>Events</li>
+      <li>Pass</li>
+    </ul>
+  </aside>
+
+  <!-- 🔹 Main Content -->
+  <main class="main">
+
+    <!-- Dashboard -->
+    <section class="card">
+      <h2>Dashboard</h2>
+      <div class="grid">
+        <div class="box">Registrations</div>
+        <div class="box">Events</div>
+        <div class="box">Certificates</div>
+        <div class="box">Attendance</div>
+      </div>
+    </section>
+
+    <!-- Registration -->
+    <section class="card">
+      <h2>Registration</h2>
+      <input type="text" placeholder="Name">
+      <select>
+        <option>Individual</option>
+        <option>Team</option>
+      </select>
+      <button>Register</button>
+    </section>
+
+    <!-- Verification -->
+    <section class="card">
+      <h2>Verification</h2>
+      <table>
+        <tr><th>Name</th><th>Status</th><th>Action</th></tr>
+        <tr>
+          <td>Alice</td>
+          <td>Pending</td>
+          <td>
+            <button class="approve">✔</button>
+            <button class="reject">✖</button>
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Certificate -->
+    <section class="card">
+      <h2>Certificate</h2>
+      <input type="text" placeholder="Name">
+      <button>Generate</button>
+      <div class="certificate">Preview</div>
+    </section>
+
+    <!-- Attendance -->
+    <section class="card">
+      <h2>Attendance</h2>
+      <div class="qr">QR</div>
+      <div class="progress">
+        <div class="progress-bar" style="width:70%">70%</div>
+      </div>
+    </section>
+
+    <!-- Events -->
+    <section class="card">
+      <h2>Events</h2>
+      <div class="grid">
+        <div class="event">Coding</div>
+        <div class="event">Dance</div>
+      </div>
+    </section>
+
+    <!-- Pass -->
+    <section class="card">
+      <h2>Entry Pass</h2>
+      <div class="qr">QR CODE</div>
+      <p class="active">Active</p>
+    </section>
+
+  </main>
+</div>
+
+</body>
+</html>

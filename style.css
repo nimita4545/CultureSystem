@@ -1,0 +1,173 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(to right, #0f172a, #1e3a8a);
+  color: #333;
+}
+
+/* Layout */
+.container {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: #1e3a8a; /* Blue */
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  color: #f87171; /* Red accent */
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  margin: 10px 0;
+  background: #2563eb;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar li:hover {
+  background: #ef4444; /* Red hover */
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  border-top: 5px solid #ef4444; /* Red highlight */
+}
+
+/* Grid */
+.grid {
+  display: flex;
+  gap: 10px;
+}
+
+.box {
+  flex: 1;
+  background: #dbeafe; /* Light blue */
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+  color: #1e3a8a;
+  font-weight: bold;
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Buttons */
+button {
+  padding: 8px;
+  border: none;
+  background: #2563eb; /* Blue */
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ef4444; /* Red */
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #1e3a8a;
+  color: white;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+/* Status Buttons */
+.approve { background: #22c55e; }
+.reject { background: #ef4444; }
+
+/* QR */
+.qr {
+  width: 100px;
+  height: 100px;
+  background: #1e3a8a;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+
+/* Certificate */
+.certificate {
+  margin-top: 9px;
+  padding: 8px;
+  border: 2px dashed #ef4444;
+  text-align: center;
+  color: #1e3a8a;
+  font-weight: bold;
+}
+
+/* Progress */
+.progress {
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: #2563eb;
+  color: white;
+  text-align: center;
+}
+
+/* Events */
+.event {
+  background: #fee2e2; /* Light red */
+  padding: 10px;
+  border-radius: 8px;
+  flex: 1;
+  color: #b91c1c;
+  font-weight: bold;
+}
+
+/* Active */
+.active {
+  color: #22c55e;
+  font-weight: bold;
+}
